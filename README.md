@@ -1,0 +1,1 @@
+# https-github.com-StephanJoubert-home_assistant_solarman
